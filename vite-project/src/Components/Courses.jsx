@@ -1,20 +1,21 @@
-import Course from "./Course"
 import "./Courses.css"
 
-const coursesData = [
+import Cours from "./Cours"
+
+const coursDate = [
   {
     "id": 1,
     "title": "React с нуля",
     "category": "Frontend",
     "image": "https://placehold.co/400x220?text=React",
     "duration": "8 недель",
-    "level": "Начальный уровень",
+    "level": "Начальный урвень",
     "price": 15000,
     "rating": 4.8
   },
   {
     "id": 2,
-    "title": "Node.js для бэкенда",
+    "title": "Nodejs для бэкенда",
     "category": "Backend",
     "image": "https://placehold.co/400x220?text=Node.js",
     "duration": "10 недель",
@@ -28,7 +29,7 @@ const coursesData = [
     "category": "Data Science",
     "image": "https://placehold.co/400x220?text=Python",
     "duration": "12 недель",
-    "level": "Начальный уровень",
+    "level": "Начальный урвень",
     "price": 20000,
     "rating": 4.9
   },
@@ -65,23 +66,22 @@ const coursesData = [
 ]
 
 
-const Courses = () => (
-    return(
-        <section class="courses">
-    <div class="container">
-      <h2 class="section-title">Наши курсы</h2>
-      <div class="courses__grid">
-        {courseData.map((course, i) => <  Course key={i} {...course}/>)}
+const Courses = () => {
+    return (
+        <section className="courses">
+    <div className="container">
+      <h2 className="section-title">Наши курсы</h2>
+      <div className="courses__grid">
+        
+         <div className="courses">
+          {coursDate.map((cours, i) => <Cours key={i} {...cours} />)}
+        </div>
+
       </div>
     </div>
   </section>
+
     )
-)
+}
 
 export default Courses
-
-
-
-
-
-
